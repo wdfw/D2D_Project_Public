@@ -4,16 +4,16 @@
 
 ### 專案問題
 
-本專案研究先進封裝中的 Die-to-Die（D2D）重佈線層（Redistribution Layer, RDL）繞線問題。給定兩個 die 上的 bump 位置、訊號配對與製程設計規則，目標是在有限的 RDL 層數內完成所有訊號連線，同時處理下列限制：
+本專案研究先進封裝中的Die-to-Die（D2D）重佈線層（Redistribution Layer, RDL）繞線問題。給定兩個die上的bump位置、訊號配對與製程設計規則，目標是在有限的RDL層數內完成所有訊號連線，同時處理下列限制：
 
-- bump、staggered via 與 escape point 的幾何位置；
-- routing channel 與 edge capacity；
-- 線寬、線距及 via/pad 間距等設計規則；
+- bump、staggered via與escape point的幾何位置；
+- routing channel與edge capacity；
+- 線寬、線距及via/pad間距等設計規則；
 - 線路交叉、壅塞與障礙物；
-- power/ground bump、power/ground plane 與 ground shielding；
+- power/ground bump、power/ground plane與ground shielding；
 - 多層分配、線長與繞線品質。
 
-本資料夾提供不同規模與 bump 分布下的多層 RDL 繞線結果，方便比較各測試案例的幾何特性與最終繞線情形。此公開資料夾不包含專案原始碼。
+本資料夾提供不同規模與bump分布下的多層RDL繞線結果，方便比較各測試案例的幾何特性與最終繞線情形。此公開資料夾不包含專案原始碼。
 
 ### 專案結構
 
@@ -29,13 +29,13 @@ D2D_Project/
         └── ...
 ```
 
-- `results/`：各測試案例的繞線結果。每個案例依 RDL 層分別提供一張完整電路圖。
-- `papers/`：與本專案方法及研究背景相關的論文 PDF。
+- `results/`：各測試案例的繞線結果。每個案例依RDL層分別提供一張完整電路圖。
+- `papers/`：與本專案方法及研究背景相關的論文PDF。
 - `README.md`：專案問題與資料夾內容說明。
 
 ### 圖片說明
 
-每張 `RDL_X.png` 對應第 X 層的完整繞線結果。圖片以多個 GUI 區域分別繪製後合併，以保留大尺寸測試案例的解析度與完整範圍。
+每張`RDL_X.png`對應第X層的完整繞線結果。圖片以多個GUI區域分別繪製後合併，以保留大尺寸測試案例的解析度與完整範圍。
 
 ---
 
